@@ -1,0 +1,31 @@
+body {
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.app-sidebar {
+    background-color: #343a40 !important;
+}
+
+.sidebar-brand {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-link {
+    text-decoration: none;
+}
+
+.app-footer {
+    font-size: 14px;
+}
+
+.card {
+    border-radius: 8px;
+}
+
+table {
+    background-color: white;
+}
+
+.btn {
+    border-radius: 5px;
+}
