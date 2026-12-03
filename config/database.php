@@ -2,10 +2,10 @@
 
 class Database
 {
-    private $host = "localhost";
-    private $db_name = "dblibreria";
-    private $username = "root";
-    private $password = "";
+    private $host = "sql212.infinityfree.com";
+    private $db_name = "if0_43605990_dblibreria";
+    private $username = "if0_43605990";
+    private $password = "FZSCtBiB6MG";
 
     public function conectar()
     {
