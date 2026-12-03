@@ -24,7 +24,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"></script>
 
 <!-- AdminLTE -->
-<script src="/bookmanager/assets/adminlte/js/adminlte.min.js"></script>
+<script src="/assets/adminlte/js/adminlte.min.js"></script>
 
 </body>
 </html>

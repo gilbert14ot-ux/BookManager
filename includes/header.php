@@ -21,7 +21,7 @@
 
     <!-- AdminLTE -->
     <link rel="stylesheet"
-          href="/bookmanager/assets/adminlte/css/adminlte.min.css">
+          href="/assets/adminlte/css/adminlte.min.css">
 
     <!-- Estilos propios -->
     <link rel="stylesheet"
